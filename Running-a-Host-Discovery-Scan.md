@@ -13,7 +13,7 @@ this diagram shows the subnets of a LAN, including VLANs and their respective IP
 
 Any kind of documentation showing which IP address ranges are in use and their respective use cases (infrastructure, Databases, Local Services) can prove useful in assessing which vulnerabilities are most critical to an organizations security.
 
-## Running a basic host discovery scan
+## Running a Basic Host Discovery Scan
 
 (assuming you already have installed Nessus and assigned a license, If not refer to [insert link here])
 
@@ -25,3 +25,17 @@ Any kind of documentation showing which IP address ranges are in use and their r
 
 **3.** On the Host Discovery Scan page, Name the scan, put a description and target folder to save the scan, Enter any target IPs and their subnet masks, and **Hit Save**
 ![image](https://github.com/user-attachments/assets/5585e655-7fb4-4257-b194-12bd41ddfaa2)
+
+
+**4.** You now have the scan and the respective targets saved, (alternatively you can just run the scan without having to target a specific IP range, but this makes the scan run faster if Nessus knows what IP ranges to target.) 
+
+Make sure the box running Nessus is connected to a point in the network that can access **all, if not most** points on the network (like a trunk port on a main switch) Then run **Scan**
+![image](https://github.com/user-attachments/assets/6f470be1-7440-4977-9b7b-d3bcf8226ed9)
+
+# Results
+
+Click on the scan that was completed once finished
+![image](https://github.com/user-attachments/assets/2dbd9b58-1abb-4a26-ab68-0d5e86fa2323)
+
+This is what the results of the scan should look like:
+![image](https://github.com/user-attachments/assets/b109ef9e-2828-4ba4-86f3-7ac40c5c7ee4)
