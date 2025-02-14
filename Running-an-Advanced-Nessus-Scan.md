@@ -50,3 +50,12 @@ Once the parameters are established, run the scan. This will take a lot longer t
 (in this example only 2 systems were scanned, however in a real environment this will take hours, sometimes **Day(s)**
 ![image](https://github.com/user-attachments/assets/be55bfe2-060a-41d3-8b56-05c7c495a796)
 
+# Results
+When the scan is complete, each host will have its own report, keep in mind that one errant host's vulnerability (like an AD) can cause all connected hosts to display a vulnerability that would otherwise not be present if that system were patched, It is very important that the Reports produced by Nessus are evaluated comprehensively.
+
+![image](https://github.com/user-attachments/assets/4e20f223-82f8-48cc-b0af-12e6017e67f0)
+Each Hosts vulnerability will have an explanation by Nessus for what it is, what steps can be taken to remediate, and how it can be exploited.
+
+***
+
+In these examples, I purposefully used deprecated web applications out of their service life, real world enterprises often also have unmaintained Webshells, Databases, and Domain Controls. While the amount of vulnerabilities will seem overwhelming, Tenable Nessus uses Common Vulnerability Scoring System (CVSS) scores (hopefully CVSSv3) to calculate the severity of the found vulnerabilities. [Here is a great article explaining what each score means](https://www.balbix.com/insights/understanding-cvss-scores/) a score of 8 or higher usually means that these vulnerabilities should be taken seriously as they require less conditions to properly exploit by an attacker.
