@@ -17,5 +17,9 @@ Any kind of documentation showing which IP address ranges are in use and their r
 
 (assuming you already have installed Nessus and assigned a license, If not refer to [insert link here])
 
-First, Go to **My Scans**, Then go to **New Scan**
+**1.** Go to **My Scans**, Then go to **New Scan**
 ![image](https://github.com/user-attachments/assets/8e1707d4-fcf8-485d-9919-fafbf24406c4)
+
+**2.** In Scan Templates, Run the **Host Discovery** Scan
+![image](https://github.com/user-attachments/assets/b2bd60c0-85ae-4fb0-9527-a7c2a26ced87)
+
