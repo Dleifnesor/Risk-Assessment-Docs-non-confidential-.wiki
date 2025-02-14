@@ -5,7 +5,7 @@
 
 First, understand the structure of the network you want to scan
 
-For example:
+_For example:_
 
 ![image](https://github.com/user-attachments/assets/ddb0b5ba-559c-484b-830d-b7c76a47dd87)
 
