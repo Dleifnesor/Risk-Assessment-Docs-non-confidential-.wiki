@@ -11,4 +11,11 @@ _For example:_
 
 this diagram shows the subnets of a LAN, including VLANs and their respective IP ranges
 
-Understanding which IP address ranges and in use, especially if those vlans are used for different use cases (like 
+Any kind of documentation showing which IP address ranges are in use and their respective use cases (infrastructure, Databases, Local Services) can prove useful in assessing which vulnerabilities are most critical to an organizations security.
+
+## Running a basic host discovery scan
+
+(assuming you already have installed Nessus and assigned a license, If not refer to [insert link here])
+
+First, Go to **My Scans**, Then go to **New Scan**
+![image](https://github.com/user-attachments/assets/8e1707d4-fcf8-485d-9919-fafbf24406c4)
