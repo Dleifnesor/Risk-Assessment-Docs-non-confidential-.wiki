@@ -14,14 +14,16 @@ Following Host Discovery
 
 ***
 
-### **3.** Enter The IP targets (Can be specific IPs and IP ranges notated in the X.X.X.X/CIDR format)
+### **3.** Enter The IP targets 
+(Can be specific IPs and IP ranges notated in the X.X.X.X/CIDR format)
 ![image](https://github.com/user-attachments/assets/49adafb8-a3fe-4d6f-9487-9082f61f7c04)
 (you can also schedule a scan in the settings page of the Advanced scan)
 ![image](https://github.com/user-attachments/assets/1aec0162-ac19-4cb4-bb7b-96c9c8033661)
 
 ***
 
-### **4.** Configure which Ports/Services to scan for in the settings page
+### **4.** Configure which Ports/Services to scan
+In the settings page
 ![image](https://github.com/user-attachments/assets/ff488a42-c7b8-4138-8d48-7faca1bf95a7)
 (optional) you can also collect identity data from the network scan by using AD DC credentials
 ![image](https://github.com/user-attachments/assets/57002832-8cd9-4cf6-a907-32f39af4f1fa)
