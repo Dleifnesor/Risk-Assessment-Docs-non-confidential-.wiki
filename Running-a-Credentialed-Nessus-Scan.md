@@ -23,3 +23,4 @@ Any kind of documentation showing which IP address ranges are in use and their r
 **2.** In Scan Templates, Run the **Host Discovery** Scan
 ![image](https://github.com/user-attachments/assets/b2bd60c0-85ae-4fb0-9527-a7c2a26ced87)
 
+**3.** On the Host Discovery Scan page, Name the scan, put a description and target folder to save the scan, Enter any target IPs and their subnet masks, and **Hit Save**
